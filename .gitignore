@@ -1,7 +1,11 @@
 build/
 constraints/
 docs/
-Makefile
-README.md
+/Makefile
+/README.md
 rtl/
 tb/
+
+# simulation outputs
+*.vvp
+*.vcd
