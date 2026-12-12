@@ -1,0 +1,35 @@
+[dumpfile] "tb_mastermind.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-20.000000 700000 -1
+[sst_width] 250
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+tb_mastermind.clk
+tb_mastermind.btnU
+tb_mastermind.btnC
+tb_mastermind.btnD
+tb_mastermind.dut.start
+tb_mastermind.dut.submit
+@24
+tb_mastermind.dut.state[2:0]
+@28
+tb_mastermind.dut.code_valid
+tb_mastermind.dut.exact_four
+tb_mastermind.dut.attempt_last
+@22
+tb_mastermind.dut.code[11:0]
+tb_mastermind.dut.guess[11:0]
+@24
+tb_mastermind.dut.attempt[3:0]
+tb_mastermind.dut.exact_reg[2:0]
+tb_mastermind.dut.partial_reg[2:0]
+@22
+tb_mastermind.dut.led[15:0]
+tb_mastermind.an[3:0]
+tb_mastermind.seg[6:0]
+[pattern_trace] 1
+[pattern_trace] 0
