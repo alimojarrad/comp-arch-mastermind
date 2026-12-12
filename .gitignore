@@ -9,3 +9,10 @@ tb/
 # simulation outputs
 *.vvp
 *.vcd
+
+# Vivado outputs (integration/build_vivado.tcl)
+vivado_build/
+.Xil/
+*.jou
+vivado*.log
+__pycache__/
